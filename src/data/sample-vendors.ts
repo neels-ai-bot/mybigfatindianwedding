@@ -1,0 +1,206 @@
+// =============================================================================
+// Sample vendor data for development / placeholder display
+// This file will be removed once Supabase is connected.
+// =============================================================================
+
+import type { VendorCardData } from "@/components/vendors/vendor-card";
+
+export const SAMPLE_VENDORS: VendorCardData[] = [
+  {
+    id: "v-001",
+    business_name: "Regal Moments Photography",
+    slug: "regal-moments-photography",
+    short_description:
+      "Award-winning South Asian wedding photography & cinematography. Capturing timeless moments with a modern editorial style.",
+    city: "Edison",
+    state: "NJ",
+    avg_rating: 4.9,
+    review_count: 127,
+    price_range_min: 350_000,
+    price_range_max: 800_000,
+    is_verified: true,
+    is_featured: true,
+    subscription_tier: "elite",
+    categories: [
+      { name: "Photography & Videography", slug: "photography" },
+    ],
+    sub_cultures: [
+      { name: "Punjabi", slug: "punjabi" },
+      { name: "Gujarati", slug: "gujarati" },
+      { name: "Pakistani", slug: "pakistani" },
+    ],
+    portfolio_images: [],
+  },
+  {
+    id: "v-002",
+    business_name: "Saffron & Spice Catering",
+    slug: "saffron-spice-catering",
+    short_description:
+      "Authentic multi-regional Indian cuisine for weddings of 100-2000+ guests. Vegetarian, Jain, and halal menus available.",
+    city: "Houston",
+    state: "TX",
+    avg_rating: 4.7,
+    review_count: 89,
+    price_range_min: 4_500,
+    price_range_max: 12_000,
+    is_verified: true,
+    is_featured: false,
+    subscription_tier: "premium",
+    categories: [{ name: "Catering & Food", slug: "catering" }],
+    sub_cultures: [
+      { name: "Gujarati", slug: "gujarati" },
+      { name: "Rajasthani", slug: "rajasthani" },
+      { name: "Punjabi", slug: "punjabi" },
+    ],
+    portfolio_images: [],
+  },
+  {
+    id: "v-003",
+    business_name: "Dulhan Dreams Bridal Studio",
+    slug: "dulhan-dreams-bridal",
+    short_description:
+      "Premier bridal makeup, hair, and styling. Specializing in HD airbrush, South Indian, and Pakistani bridal looks.",
+    city: "Jersey City",
+    state: "NJ",
+    avg_rating: 4.8,
+    review_count: 214,
+    price_range_min: 80_000,
+    price_range_max: 250_000,
+    is_verified: true,
+    is_featured: true,
+    subscription_tier: "elite",
+    categories: [
+      { name: "Bridal Makeup & Hair", slug: "bridal-makeup" },
+    ],
+    sub_cultures: [
+      { name: "Pakistani", slug: "pakistani" },
+      { name: "Bengali", slug: "bengali" },
+      { name: "Hyderabadi", slug: "hyderabadi" },
+    ],
+    portfolio_images: [],
+  },
+  {
+    id: "v-004",
+    business_name: "Maharaja Mandap & Decor",
+    slug: "maharaja-mandap-decor",
+    short_description:
+      "Luxury mandap design, floral installations, and full venue transformation. We bring your Pinterest board to life.",
+    city: "Atlanta",
+    state: "GA",
+    avg_rating: 4.6,
+    review_count: 64,
+    price_range_min: 500_000,
+    price_range_max: 2_500_000,
+    is_verified: true,
+    is_featured: false,
+    subscription_tier: "premium",
+    categories: [
+      { name: "Decoration & Mandap", slug: "decoration-mandap" },
+    ],
+    sub_cultures: [
+      { name: "Telugu", slug: "telugu" },
+      { name: "Tamil", slug: "tamil" },
+      { name: "Kannada", slug: "kannada" },
+    ],
+    portfolio_images: [],
+  },
+  {
+    id: "v-005",
+    business_name: "DJ Vik Entertainment",
+    slug: "dj-vik-entertainment",
+    short_description:
+      "High-energy DJ, MC, and live dhol for sangeets, receptions, and baraats. Bollywood, Bhangra, hip-hop, and EDM.",
+    city: "Dallas",
+    state: "TX",
+    avg_rating: 4.9,
+    review_count: 178,
+    price_range_min: 150_000,
+    price_range_max: 400_000,
+    is_verified: true,
+    is_featured: true,
+    subscription_tier: "elite",
+    categories: [
+      { name: "DJ & Music", slug: "dj-music" },
+      { name: "Live Music & Dhol Players", slug: "live-music" },
+    ],
+    sub_cultures: [
+      { name: "Punjabi", slug: "punjabi" },
+      { name: "Gujarati", slug: "gujarati" },
+    ],
+    portfolio_images: [],
+  },
+  {
+    id: "v-006",
+    business_name: "Mehndi by Priya",
+    slug: "mehndi-by-priya",
+    short_description:
+      "Intricate bridal mehndi with Rajasthani, Arabic, and fusion designs. Also offering mehndi parties and group sessions.",
+    city: "San Jose",
+    state: "CA",
+    avg_rating: 5.0,
+    review_count: 96,
+    price_range_min: 30_000,
+    price_range_max: 120_000,
+    is_verified: true,
+    is_featured: false,
+    subscription_tier: "basic",
+    categories: [
+      { name: "Mehndi / Henna Artists", slug: "mehndi-artists" },
+    ],
+    sub_cultures: [
+      { name: "Rajasthani", slug: "rajasthani" },
+      { name: "Marwari", slug: "marwari" },
+      { name: "Gujarati", slug: "gujarati" },
+    ],
+    portfolio_images: [],
+  },
+  {
+    id: "v-007",
+    business_name: "Pandit Sharma & Associates",
+    slug: "pandit-sharma-associates",
+    short_description:
+      "Experienced Hindu priests performing Vedic ceremonies in Hindi, Sanskrit, and English. Customized ceremony scripts.",
+    city: "Chicago",
+    state: "IL",
+    avg_rating: 4.8,
+    review_count: 53,
+    price_range_min: 50_000,
+    price_range_max: 150_000,
+    is_verified: true,
+    is_featured: false,
+    subscription_tier: "premium",
+    categories: [
+      { name: "Priests / Pandits / Maulvis", slug: "priests-pandits" },
+    ],
+    sub_cultures: [
+      { name: "UP / Bihari", slug: "up-bihari" },
+      { name: "Bengali", slug: "bengali" },
+      { name: "Maharashtrian", slug: "maharashtrian" },
+    ],
+    portfolio_images: [],
+  },
+  {
+    id: "v-008",
+    business_name: "Anarkali Couture & Jewels",
+    slug: "anarkali-couture-jewels",
+    short_description:
+      "Curated collection of designer lehengas, sherwanis, and bridal jewelry. In-house alterations and styling consultations.",
+    city: "Fremont",
+    state: "CA",
+    avg_rating: 4.5,
+    review_count: 41,
+    price_range_min: 100_000,
+    price_range_max: 500_000,
+    is_verified: false,
+    is_featured: false,
+    subscription_tier: "basic",
+    categories: [
+      { name: "Bridal Wear & Jewelry", slug: "bridal-wear" },
+    ],
+    sub_cultures: [
+      { name: "Punjabi", slug: "punjabi" },
+      { name: "Sindhi", slug: "sindhi" },
+    ],
+    portfolio_images: [],
+  },
+];
